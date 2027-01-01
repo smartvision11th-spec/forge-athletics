@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge Athletics | Strength gym</title>
+<meta name="description" content="Coached strength training. Book a free first session.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link href="styles.css" rel="stylesheet"></head><body>
+<a class="skip" href="#top">Skip to content</a><header id="nav"><a href="#top" class="mark">FORGE</a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><nav id="links"><a href="#training">Training</a><a href="#coaching">Coaching</a><a href="#timetable">Timetable</a><a href="#membership">Membership</a></nav><a class="btn" data-wa="I want to book a free trial">Book a trial</a></header>
+<main id="top">
+<section class="hero"><img data-photo="hero" alt=""><div class="heroText"><h1 id="word">FORGE</h1><h2>Get strong with a coach on your form.</h2><p>Coached strength training for first-timers and competitors. Your first session is free.</p><p><a class="btn" data-wa="Free first session">Book a free session</a> <a class="btn ghost" href="#timetable">See class times</a></p></div></section>
+<section class="floor"><figure><img data-photo="floor" alt=""></figure><div><h2>A floor built for lifting.</h2><p>Bars, plates and racks, with room to use them. Come and see it before you pay anything.</p></div></section>
+<section id="training" class="temper"><div class="stage"><canvas id="bar" aria-label="3D barbell. Drag to rotate." role="img"></canvas></div><ol id="phases"></ol></section>
+<section id="coaching" class="coach"><h2>What a coach fixes.</h2><div id="fixes"></div></section>
+<section id="timetable"><h2>Next class</h2><p id="next" aria-live="polite"></p><div id="filters"></div><ul id="classes"></ul></section>
+<section id="membership"><h2>Membership</h2><ul id="plans"></ul><p class="note">Sample prices and times. Replace with real ones before launch.</p></section>
+<section class="visit"><img data-photo="visit" alt=""><div><h2>First session is free.</h2><p>Bring shoes and water. A coach checks how you squat, hinge and press, then suggests a phase.</p><p id="where"></p></div>
+<form id="enquiry" novalidate><h3>Book your free session</h3>
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Mobile number<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" required></label>
+<label>I’m asking about<select name="topic"><option>Free first session</option></select></label>
+<button class="btn">Send on WhatsApp</button><p id="status" role="status"></p></form></section>
+</main><a class="btn dock" data-wa="Free first session">Book a free session</a><footer>Forge Athletics. Demo site. <span id="credits"></span></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/content.js"></script><script src="js/ui.js"></script><script src="js/barbell.js"></script><script src="js/motion.js"></script>
+</body></html>
